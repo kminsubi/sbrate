@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01 15:04:03",
+  "generated_at": "2026-12-01 19:08:36",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
   "notify": true,
-  "fingerprint": "cb78622eeebf1dee",
-  "previous_fingerprint": "62c63e8b3046b82d",
+  "fingerprint": "62c63e8b3046b82d",
+  "previous_fingerprint": "cb78622eeebf1dee",
   "collector_outcomes": {
     "deposit": "success",
     "pension": "success"
@@ -22,8 +22,8 @@
       "rows": 13,
       "banks": 13,
       "valid_rate_rows": 10,
-      "verified_today": 4,
-      "retained_last_good": 5,
+      "verified_today": 5,
+      "retained_last_good": 4,
       "unavailable_rows": 3,
       "fetch_failed_rows": 0,
       "woori_rate_12m": 3.7
@@ -45,12 +45,6 @@
       "key": "isa:retained:kb",
       "section": "ISA",
       "message": "KB 오늘 공식확인 실패 → 직전 정상값 유지 중입니다."
-    },
-    {
-      "level": "WARNING",
-      "key": "isa:retained:신한",
-      "section": "ISA",
-      "message": "신한 오늘 공식확인 실패 → 직전 정상값 유지 중입니다."
     },
     {
       "level": "WARNING",
