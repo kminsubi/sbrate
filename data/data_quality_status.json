@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01 19:08:36",
+  "generated_at": "2026-12-02 22:14:36",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
-  "notify": true,
+  "notify": false,
   "fingerprint": "62c63e8b3046b82d",
-  "previous_fingerprint": "cb78622eeebf1dee",
+  "previous_fingerprint": "62c63e8b3046b82d",
   "collector_outcomes": {
     "deposit": "success",
     "pension": "success"
@@ -74,7 +74,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 123일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 124일."
     },
     {
       "level": "WARNING",
