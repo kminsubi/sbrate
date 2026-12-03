@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04 02:28:00",
+  "generated_at": "2026-12-04 06:08:50",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
-  "notify": true,
+  "notify": false,
   "fingerprint": "62c63e8b3046b82d",
-  "previous_fingerprint": "650fccd253c9e21b",
+  "previous_fingerprint": "62c63e8b3046b82d",
   "collector_outcomes": {
     "deposit": "success",
     "pension": "success"
