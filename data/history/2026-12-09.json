@@ -1,8 +1,8 @@
 {
-  "snapshot_at": "2026-12-09 10:00:31",
+  "snapshot_at": "2026-12-09 10:31:40",
   "timezone": "Asia/Seoul",
   "update_info": {
-    "last_update": "2026-12-09 09:54:08",
+    "last_update": "2026-12-09 10:25:18",
     "count": 392,
     "bank_count": 79,
     "timezone": "Asia/Seoul",
@@ -11000,15 +11000,15 @@
       },
       "status": "verified_official_fallback",
       "source_url": "https://m.woorisavingsbank.com/product/deposite/view.do?depositeOrder=high&page=1&prdSn=315",
-      "updated_at": "2026-12-09 09:57:53",
+      "updated_at": "2026-12-09 10:28:58",
       "collector": "woori_isa_verified_fallback",
       "disclosure_date": "2026-07-31",
       "reference_date": "2026-07-31",
       "disclosure_date_source": "verified_official_fallback_date",
       "disclosure_date_url": "https://m.woorisavingsbank.com/product/deposite/view.do?depositeOrder=high&page=1&prdSn=315",
-      "fetch_error": "https://www.woorisavingsbank.com/product/deposite/view.do?depositeOrder=high&page=1&prdSn=315: HTTPSConnectionPool(host='www.woorisavingsbank.com', port=443): Max retries exceeded with url: /product/deposite/view.do?depositeOrder=high&page=1&prdSn=315 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.woorisavingsbank.com', port=443) at 0x7c288f449a90>, 'Connection to www.woorisavingsbank.com timed out. (connect timeout=8)')) | https://m.woorisavingsbank.com/product/deposite/view.do?depositeOrder=high&page=1&prdSn=315: HTTPSConnectionPool(host='m.woorisavingsbank.com', port=443): Max retries exceeded with url: /product/deposite/view.do?depositeOrder=high&page=1&prdSn=315 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.woorisavingsbank.com', port=443) at 0x7c288f422490>, 'Connection to m.woorisavingsbank.com timed out. (connect timeout=8)'))",
+      "fetch_error": "https://www.woorisavingsbank.com/product/deposite/view.do?depositeOrder=high&page=1&prdSn=315: HTTPSConnectionPool(host='www.woorisavingsbank.com', port=443): Max retries exceeded with url: /product/deposite/view.do?depositeOrder=high&page=1&prdSn=315 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.woorisavingsbank.com', port=443) at 0x750893041940>, 'Connection to www.woorisavingsbank.com timed out. (connect timeout=8)')) | https://m.woorisavingsbank.com/product/deposite/view.do?depositeOrder=high&page=1&prdSn=315: HTTPSConnectionPool(host='m.woorisavingsbank.com', port=443): Max retries exceeded with url: /product/deposite/view.do?depositeOrder=high&page=1&prdSn=315 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.woorisavingsbank.com', port=443) at 0x75089301a490>, 'Connection to m.woorisavingsbank.com timed out. (connect timeout=8)'))",
       "note": "우리금융 공식 ISA 상품페이지 접속 실패로 마지막 검증 공식값 유지. 공식 금리안내 기준일 2026-07-31: 3개월 2.40%, 6개월 3.70%, 12개월 3.70%, 24개월 3.30%, 36개월 3.00%. 공식 페이지 접속이 복구되면 자동수집값을 우선 사용.",
-      "collected_at": "2026-12-09 09:57:53"
+      "collected_at": "2026-12-09 10:28:58"
     },
     {
       "bank": "KB",
@@ -11024,7 +11024,7 @@
       "status": "stale_retained_after_fetch_error",
       "source_url": "https://www.kbsavings.com/websquare/engine/callJsonService.jsp?serviceID=S_CommonItemService_getItemInfo",
       "updated_at": "2026-10-02 05:27:02",
-      "note": "KB저축은행 공식 WebSquare 상품정보 API. ITEM_CODE=IB13(ISA정기예금)의 이율안내 표에서 기간별 적용이율만 수집. 복리수익률/중도해지이율 제외. API payload#2 사용. | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
+      "note": "KB저축은행 공식 WebSquare 상품정보 API. ITEM_CODE=IB13(ISA정기예금)의 이율안내 표에서 기간별 적용이율만 수집. 복리수익률/중도해지이율 제외. API payload#2 사용. | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
       "disclosure_date": "2026-09-07",
       "collected_at": "2026-10-02 05:27:02",
       "disclosure_date_source": "kb_rate_table_sejeon_basis",
@@ -11032,7 +11032,7 @@
       "stale": true,
       "retained_last_good": true,
       "last_fetch_status": "fetch_or_parse_error",
-      "last_attempt_at": "2026-12-09 09:57:56",
+      "last_attempt_at": "2026-12-09 10:29:00",
       "last_fetch_error": "HTTPSConnectionPool(host='www.kbsavings.com', port=443): Max retries exceeded with url: /websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB13 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
       "retry_attempt_at": "2026-12-08 16:14:34",
       "retry_phase": "06:30_second_check"
@@ -11051,7 +11051,7 @@
       "status": "stale_retained_after_fetch_error",
       "source_url": "https://www.shinhansavings.com/api/PD0080/selectSavPd.json",
       "updated_at": "2026-12-05 12:01:02",
-      "note": "신한저축은행 공식 ISA정기예금 API. dscr10220.LIST의 CLASS_CD=24014, FM_TERM별 APLY_RATE 약정이율 사용. 공식 가입기간 3/6/12/24개월, 36개월 미제공. | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
+      "note": "신한저축은행 공식 ISA정기예금 API. dscr10220.LIST의 CLASS_CD=24014, FM_TERM별 APLY_RATE 약정이율 사용. 공식 가입기간 3/6/12/24개월, 36개월 미제공. | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
       "disclosure_date": "2026-12-05",
       "collected_at": "2026-12-05 12:01:02",
       "disclosure_date_source": "shinhan_rate_guide_current_basis",
@@ -11061,7 +11061,7 @@
       "stale": true,
       "retained_last_good": true,
       "last_fetch_status": "fetch_or_parse_error",
-      "last_attempt_at": "2026-12-09 09:58:23",
+      "last_attempt_at": "2026-12-09 10:29:27",
       "last_fetch_error": "신한 ISA 공식 API 수집 실패: HTTPSConnectionPool(host='www.shinhansavings.com', port=443): Read timed out. (read timeout=20)"
     },
     {
@@ -11078,7 +11078,7 @@
       "status": "stale_retained_after_fetch_error",
       "source_url": "https://www.hanasavings.com/YPR/YPR0103",
       "updated_at": "2026-11-16 05:32:00",
-      "note": "하나저축은행 공식 ISA 정기예금 상세페이지 적용금리 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
+      "note": "하나저축은행 공식 ISA 정기예금 상세페이지 적용금리 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
       "disclosure_date": "2026-11-01",
       "collected_at": "2026-11-16 05:32:00",
       "disclosure_date_source": "hana_rate_table_current_basis",
@@ -11086,7 +11086,7 @@
       "stale": true,
       "retained_last_good": true,
       "last_fetch_status": "fetch_or_parse_error",
-      "last_attempt_at": "2026-12-09 09:59:03",
+      "last_attempt_at": "2026-12-09 10:30:08",
       "last_fetch_error": "403 Client Error: Forbidden for url: https://www.hanasavings.com/YPR/YPR0103",
       "retry_attempt_at": "2026-12-08 16:14:34",
       "retry_phase": "06:30_second_check"
@@ -11104,10 +11104,10 @@
       },
       "status": "verified_source_rate_pending",
       "source_url": "https://www.sbisb.co.kr/gds0010100.act",
-      "updated_at": "2026-12-09 09:59:05",
+      "updated_at": "2026-12-09 10:30:09",
       "note": "공식 상품공시 화면에 ISA 카테고리 존재 확인. 상세 금리 값은 현재 공개 HTML에서 확인되지 않아 None 유지.",
       "disclosure_date": null,
-      "collected_at": "2026-12-09 09:59:05",
+      "collected_at": "2026-12-09 10:30:09",
       "disclosure_date_source": "not_found"
     },
     {
@@ -11126,14 +11126,14 @@
       "updated_at": "2026-10-23 04:23:07",
       "effective_date": "2026-10-01",
       "depsGdsSqno": "1261",
-      "note": "OK저축은행 공식 홈페이지 상품정보 API 자동수집. ISA / depsGdsSqno=1261 / 시행일=2026-10-01 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
+      "note": "OK저축은행 공식 홈페이지 상품정보 API 자동수집. ISA / depsGdsSqno=1261 / 시행일=2026-10-01 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
       "disclosure_date": "2026-10-01",
       "collected_at": "2026-10-23 04:23:07",
       "disclosure_date_source": "existing_collector",
       "stale": true,
       "retained_last_good": true,
       "last_fetch_status": "fetch_or_parse_error",
-      "last_attempt_at": "2026-12-09 09:59:07",
+      "last_attempt_at": "2026-12-09 10:30:16",
       "last_fetch_error": "400 Client Error: Bad Request for url: https://www.oksavingsbank.com/serviceEndpoint/httpService/request.json",
       "retry_attempt_at": "2026-12-08 16:14:34",
       "retry_phase": "06:30_second_check"
@@ -11151,14 +11151,14 @@
       },
       "status": "verified_official",
       "source_url": "https://sb.koreainvestment.com/?PRD-PDS001-10#",
-      "updated_at": "2026-12-09 09:59:44",
+      "updated_at": "2026-12-09 10:30:56",
       "reference_date": null,
       "collector": "koreainvest_websquare_selenium",
       "note": "한국투자저축은행 공식 WebSquare ISA정기예금 금리안내 표 자동수집.",
       "browser": "Chrome",
       "selenium_attempt": 1,
       "disclosure_date": null,
-      "collected_at": "2026-12-09 09:59:44",
+      "collected_at": "2026-12-09 10:30:56",
       "disclosure_date_source": "not_collected"
     },
     {
@@ -11174,12 +11174,12 @@
       },
       "status": "verified_official",
       "source_url": "https://www.welcomebank.co.kr/ib20/mnu/IBNFPMDSP001?ib20_wc=IBNFPMDSP001_00:IBNFPMCMN001_00&prdCd=1120255020&sysDsCd=01",
-      "updated_at": "2026-12-09 10:00:22",
+      "updated_at": "2026-12-09 10:31:32",
       "disclosure_date": "2026-12-09",
       "disclosure_date_source": "welcome_rate_table_reference_date",
       "disclosure_date_url": "https://www.welcomebank.co.kr/ib20/mnu/IBNFPMDSP001?ib20_wc=IBNFPMDSP001_00:IBNFPMCMN001_00&prdCd=1120255020&sysDsCd=01",
       "note": "웰컴저축은행 공식 WELCOME ISA 정기예금 상세페이지. 금리안내 약정금리 표의 3/6/12/24/36개월 연이율 사용. 괄호 안 연수익률 및 중도해지이율 제외.",
-      "collected_at": "2026-12-09 10:00:22"
+      "collected_at": "2026-12-09 10:31:32"
     },
     {
       "bank": "애큐온",
@@ -11194,10 +11194,10 @@
       },
       "status": "verified_official",
       "source_url": "https://www.acuonsb.co.kr/sd_TUB_GD_INFO_T.jct",
-      "updated_at": "2026-12-09 10:00:27",
+      "updated_at": "2026-12-09 10:31:36",
       "note": "애큐온저축은행 공식 JEX 상품정보 API. GD_INFO_C=1201170, REC_001의 INT_TYPE=1 약정금리 중 COND_TRM별 CONT_APLY_INT 사용.",
       "disclosure_date": "2026-12-01",
-      "collected_at": "2026-12-09 10:00:27",
+      "collected_at": "2026-12-09 10:31:36",
       "disclosure_date_source": "acuon_official_api:payload.CHNG_DATETIME",
       "disclosure_date_url": "https://www.acuonsb.co.kr/sd_TUB_GD_INFO_T.jct"
     },
@@ -11214,10 +11214,10 @@
       },
       "status": "verified_official",
       "source_url": "https://www.daolsb.com/deposit/goods.do?gds_cd=DA104&gds_clss_cd=DA",
-      "updated_at": "2026-12-09 10:00:28",
+      "updated_at": "2026-12-09 10:31:37",
       "note": "다올저축은행 공식 ISA 정기예금 약정이율, 최종금리변경일 2026-03-26",
       "disclosure_date": "2026-03-26",
-      "collected_at": "2026-12-09 10:00:28",
+      "collected_at": "2026-12-09 10:31:37",
       "disclosure_date_source": "existing_collector"
     },
     {
@@ -11236,14 +11236,14 @@
       "updated_at": "2026-10-22 04:31:28",
       "effective_date": "2026-07-08",
       "api_url": "https://www.idbsb.com/itb/dps/inr/selectDpstInrstGuidance.do",
-      "note": "DB저축은행 공식 홈페이지 ISA 금리안내 API 자동수집. 기준일=2026-07-08 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
+      "note": "DB저축은행 공식 홈페이지 ISA 금리안내 API 자동수집. 기준일=2026-07-08 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
       "disclosure_date": "2026-07-08",
       "collected_at": "2026-10-22 04:31:28",
       "disclosure_date_source": "existing_collector",
       "stale": true,
       "retained_last_good": true,
       "last_fetch_status": "fetch_or_parse_error",
-      "last_attempt_at": "2026-12-09 10:00:31",
+      "last_attempt_at": "2026-12-09 10:31:40",
       "last_fetch_error": "DB official API TLS/request failed | normal: HTTPSConnectionPool(host='www.idbsb.com', port=443): Max retries exceeded with url: /w2/itb/dps/inr/dpstInrstGuidance.xml (Caused by SSLError(SSLError(1, '[SSL: WRONG_SIGNATURE_TYPE] wrong signature type (_ssl.c:1035)'))) | compat_seclevel1: 400 Client Error: Bad Request for url: https://www.idbsb.com/itb/dps/inr/selectDpstInrstGuidance.do | compat_seclevel0: 400 Client Error: Bad Request for url: https://www.idbsb.com/itb/dps/inr/selectDpstInrstGuidance.do",
       "retry_attempt_at": "2026-12-08 16:14:34",
       "retry_phase": "06:30_second_check"
@@ -11261,9 +11261,9 @@
       },
       "status": "research_pending",
       "source_url": null,
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_date": null,
-      "collected_at": "2026-12-09 10:00:31",
+      "collected_at": "2026-12-09 10:31:40",
       "disclosure_date_source": "not_found"
     },
     {
@@ -11279,10 +11279,10 @@
       },
       "status": "verified_source_rate_pending",
       "source_url": "https://www.nhsavingsbank.co.kr/dpisPrd/view.do?prdCode=24302",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "note": "공식 상세페이지에서 상품 존재 확인. 현재 HTML에서 적용금리 숫자가 비어 있어 금리는 None 유지.",
       "disclosure_date": null,
-      "collected_at": "2026-12-09 10:00:31",
+      "collected_at": "2026-12-09 10:31:40",
       "disclosure_date_source": "not_found"
     }
   ],
@@ -11300,7 +11300,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.woorisavingsbank.com/product/deposite/list.do",
-      "updated_at": "2026-12-09 09:57:53",
+      "updated_at": "2026-12-09 10:28:58",
       "rate_month": "2026-11",
       "rate_type": "IRP/DC·IRP",
       "effective_date": "2026-08-01",
@@ -11358,9 +11358,9 @@
       "disclosure_status": "verified_disclosure",
       "disclosure_date": "2026-11-01",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 09:57:53",
+      "collected_at": "2026-12-09 10:28:58",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "KB",
@@ -11375,7 +11375,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.kbsavings.com/websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18",
-      "updated_at": "2026-12-09 09:57:59",
+      "updated_at": "2026-12-09 10:29:03",
       "note": "KB IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.kbsavings.com', port=443): Max retries exceeded with url: /websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))) | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
       "disclosure_sources": [
         {
@@ -11433,9 +11433,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 09:57:59",
+      "collected_at": "2026-12-09 10:29:03",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "신한",
@@ -11450,8 +11450,8 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.shinhansavings.com/PD_0081",
-      "updated_at": "2026-12-09 09:58:43",
-      "note": "신한 IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.shinhansavings.com', port=443): Max retries exceeded with url: /PD_0081 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shinhansavings.com', port=443) at 0x7c288f423ed0>, 'Connection to www.shinhansavings.com timed out. (connect timeout=20)')) | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
+      "updated_at": "2026-12-09 10:29:47",
+      "note": "신한 IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.shinhansavings.com', port=443): Max retries exceeded with url: /PD_0081 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shinhansavings.com', port=443) at 0x75089301bed0>, 'Connection to www.shinhansavings.com timed out. (connect timeout=20)')) | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -11525,9 +11525,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 09:58:43",
+      "collected_at": "2026-12-09 10:29:47",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "하나",
@@ -11542,7 +11542,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.hanasavings.com/YPR/YPR0104",
-      "updated_at": "2026-12-09 09:59:04",
+      "updated_at": "2026-12-09 10:30:08",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -11600,9 +11600,9 @@
       "note": "개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 09:59:04",
+      "collected_at": "2026-12-09 10:30:08",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "SBI",
@@ -11617,7 +11617,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.sbisb.co.kr/gds0010100.act",
-      "updated_at": "2026-12-09 09:59:05",
+      "updated_at": "2026-12-09 10:30:09",
       "note": "공식 상품공시 화면에 퇴직연금 카테고리 존재 확인. 상세 금리 값은 현재 공개 HTML에서 확인되지 않아 None 유지. | 최신 사업자 IRP 공시값 우선 적용",
       "disclosure_sources": [
         {
@@ -11674,9 +11674,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 09:59:05",
+      "collected_at": "2026-12-09 10:30:09",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "OK",
@@ -11691,7 +11691,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": null,
-      "updated_at": "2026-12-09 09:59:07",
+      "updated_at": "2026-12-09 10:30:16",
       "note": "OK저축은행 공식 IRP API 수집 실패: 400 Client Error: Bad Request for url: https://www.oksavingsbank.com/serviceEndpoint/httpService/request.json | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
       "disclosure_sources": [
         {
@@ -11733,9 +11733,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 09:59:07",
+      "collected_at": "2026-12-09 10:30:16",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "한국투자",
@@ -11750,7 +11750,7 @@
       },
       "status": "verified_official",
       "source_url": "https://sb.koreainvestment.com/?PRD-PDS001-11#",
-      "updated_at": "2026-12-09 10:00:18",
+      "updated_at": "2026-12-09 10:31:29",
       "db_rates": {
         "3m": 2.0,
         "6m": 4.4,
@@ -11771,11 +11771,11 @@
       "browser": "Chrome",
       "selenium_attempt": 1,
       "disclosure_date": null,
-      "collected_at": "2026-12-09 10:00:18",
+      "collected_at": "2026-12-09 10:31:29",
       "disclosure_date_source": "not_collected",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "disclosure_checked_at": "2026-12-09 09:57:36",
+      "disclosure_checked_at": "2026-12-09 10:28:41",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -11859,7 +11859,7 @@
       },
       "status": "verified_official_partial",
       "source_url": "https://www.welcomebank.co.kr/ib20/mnu/IBNFPMDSP001?ib20_wc=IBNFPMDSP001_00:IBNFPMCMN001_00&prdCd=1120255021&sysDsCd=01",
-      "updated_at": "2026-12-09 10:00:24",
+      "updated_at": "2026-12-09 10:31:34",
       "rate_month": "2026-11",
       "rate_type": "DC/IRP",
       "disclosure_date": "2026-11-01",
@@ -11886,8 +11886,8 @@
       ],
       "disclosure_status": "verified_disclosure_partial",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 10:00:24",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "collected_at": "2026-12-09 10:31:34",
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "애큐온",
@@ -11902,7 +11902,7 @@
       },
       "status": "verified_official",
       "source_url": "https://www.acuonsb.co.kr/sd_TUB_GD_INFO_T.jct",
-      "updated_at": "2026-12-09 10:00:28",
+      "updated_at": "2026-12-09 10:31:36",
       "note": "애큐온저축은행 공식 JEX 퇴직연금 상품정보 API. GD_INFO_C=1201171의 DC/IRP형 약정금리만 사용. REC_001, INT_TYPE=1, COND_TRM별 CONT_APLY_INT 기준.",
       "disclosure_sources": [
         {
@@ -11977,9 +11977,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 10:00:28",
+      "collected_at": "2026-12-09 10:31:36",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "다올",
@@ -11994,7 +11994,7 @@
       },
       "status": "verified_official",
       "source_url": "https://www.daolsb.com/deposit/goods.do?gds_cd=DA106",
-      "updated_at": "2026-12-09 10:00:28",
+      "updated_at": "2026-12-09 10:31:37",
       "note": "다올저축은행 공식 퇴직연금 정기예금 DC형/IRP형 약정이율, 최종금리변경일 2026-08-01",
       "disclosure_sources": [
         {
@@ -12051,9 +12051,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 10:00:28",
+      "collected_at": "2026-12-09 10:31:37",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "DB",
@@ -12068,7 +12068,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": null,
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12125,9 +12125,9 @@
       "rate_type": "IRP/DC·IRP",
       "note": "최신 사업자 IRP 공시값 우선 적용",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 10:00:31",
+      "collected_at": "2026-12-09 10:31:40",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "JT친애",
@@ -12142,7 +12142,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": null,
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12199,9 +12199,9 @@
       "rate_type": "IRP/DC·IRP",
       "note": "최신 사업자 IRP 공시값 우선 적용",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 10:00:31",
+      "collected_at": "2026-12-09 10:31:40",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "NH",
@@ -12216,7 +12216,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.nhsavingsbank.co.kr/dpisPrd/view.do?prdCode=24601",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "note": "공식 상세페이지에서 상품 존재 확인. 금리는 월별 공지/첨부 기반이라 전용 수집기 전까지 None 유지. | 최신 사업자 IRP 공시값 우선 적용",
       "disclosure_sources": [
         {
@@ -12243,9 +12243,9 @@
       "disclosure_date": "2026-11-01",
       "rate_type": "IRP/DC·IRP",
       "rate_basis": "IRP/DC·IRP 약정금리",
-      "collected_at": "2026-12-09 10:00:31",
+      "collected_at": "2026-12-09 10:31:40",
       "disclosure_date_source": "existing_collector",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "BNK",
@@ -12260,7 +12260,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12297,7 +12297,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "IBK",
@@ -12312,7 +12312,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12367,7 +12367,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "OSB",
@@ -12382,7 +12382,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12401,7 +12401,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "고려",
@@ -12416,7 +12416,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12453,7 +12453,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "대신",
@@ -12468,7 +12468,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12505,7 +12505,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "더케이",
@@ -12520,7 +12520,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12557,7 +12557,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "모아",
@@ -12572,7 +12572,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12609,7 +12609,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "바로",
@@ -12624,7 +12624,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12661,7 +12661,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "예가람",
@@ -12676,7 +12676,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12713,7 +12713,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "유안타",
@@ -12728,7 +12728,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12765,7 +12765,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "키움",
@@ -12780,7 +12780,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12817,7 +12817,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "키움YES",
@@ -12832,7 +12832,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12887,7 +12887,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "푸른",
@@ -12902,7 +12902,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -12948,7 +12948,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     },
     {
       "bank": "한화",
@@ -12963,7 +12963,7 @@
       },
       "status": "verified_disclosure_merged",
       "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
-      "updated_at": "2026-12-09 10:00:31",
+      "updated_at": "2026-12-09 10:31:40",
       "disclosure_sources": [
         {
           "source_name": "통합연금포털_원리금보장상품",
@@ -13009,7 +13009,7 @@
       "rate_basis": "IRP/DC·IRP 약정금리",
       "collection_scope": "irp_only_disclosure",
       "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
-      "disclosure_checked_at": "2026-12-09 09:57:36"
+      "disclosure_checked_at": "2026-12-09 10:28:41"
     }
   ]
 }
