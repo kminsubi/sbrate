@@ -197,6 +197,20 @@ def main():
         if isinstance(new_irp, dict):
             result_irp.append(new_irp)
 
+    # 통합공시 전용 IRP 행(개별 홈페이지 수집 대상이 아닌 은행)은 재시도 대상이 아니다.
+    # 여기서 다시 조회하지 않고 00:30 결과를 그대로 남긴다.
+    disclosure_only = [
+        row
+        for bank, row in previous_irp.items()
+        if bank not in banks_cfg and isinstance(row, dict)
+    ]
+    if disclosure_only:
+        result_irp.extend(disclosure_only)
+        print(
+            "kept disclosure-only IRP rows:",
+            ", ".join(row.get("bank", "") for row in disclosure_only),
+        )
+
     if result_isa:
         save(ISA, result_isa)
     if result_irp:
