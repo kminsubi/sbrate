@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09 09:50:00",
+  "generated_at": "2026-12-09 10:00:31",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
   "notify": true,
-  "fingerprint": "36b0d0b8d7fb9434",
-  "previous_fingerprint": "5b5d5e16bd531539",
+  "fingerprint": "d725a9582f7206fc",
+  "previous_fingerprint": "36b0d0b8d7fb9434",
   "collector_outcomes": {
     "deposit": "success",
     "pension": "success"
@@ -40,12 +40,6 @@
     }
   },
   "issues": [
-    {
-      "level": "WARNING",
-      "key": "deposit:large_rate_change",
-      "section": "정기예금",
-      "message": "비정상 급변 후보: 청주 E-정기예금 24개월 +0.60%p."
-    },
     {
       "level": "WARNING",
       "key": "isa:retained:kb",

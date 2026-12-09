@@ -2655,9 +2655,9 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": 0.2,
-        "change_24": 0.2,
-        "change_36": 0.2
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "삼호",
@@ -2683,9 +2683,9 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": 0.2,
-        "change_24": 0.2,
-        "change_36": 0.2
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "세람",
@@ -2988,12 +2988,12 @@
         "url": "http://www.cheongjubank.com",
         "homepage": "http://www.cheongjubank.com",
         "tel": "0432569114",
-        "change_1": 0.3,
-        "change_3": 0.5,
-        "change_6": 0.45,
-        "change_12": 0.3,
-        "change_24": 0.4,
-        "change_36": 0.2
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "청주",
@@ -3016,12 +3016,12 @@
         "url": "http://www.cheongjubank.com",
         "homepage": "http://www.cheongjubank.com",
         "tel": "0432569114",
-        "change_1": 0.3,
-        "change_3": 0.5,
-        "change_6": 0.45,
-        "change_12": 0.3,
-        "change_24": 0.4,
-        "change_36": 0.2
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "청주",
@@ -3044,12 +3044,12 @@
         "url": "http://www.cheongjubank.com",
         "homepage": "http://www.cheongjubank.com",
         "tel": "0432569114",
-        "change_1": 0.3,
-        "change_3": 0.5,
-        "change_6": 0.45,
-        "change_12": 0.3,
-        "change_24": 0.6,
-        "change_36": 0.4
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "한국투자",
@@ -4223,7 +4223,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.06,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -4279,7 +4279,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.06,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -6602,8 +6602,8 @@
         "tel": "0432569114",
         "change_1": 0,
         "change_3": 0,
-        "change_6": 0.45,
-        "change_12": 0.3,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
