@@ -2846,6 +2846,14 @@ def merge_irp_disclosure(bank,current,disclosure_banks):
         "NH",
     }
 
+    status_text=clean(current.get("status")).lower()
+    direct_fetch_failed=(
+        "fetch_or_parse_error" in status_text
+        or "fetch_error" in status_text
+        or status_text.startswith("stale")
+        or current.get("retained_last_good") is True
+    )
+
     changed=0
 
     for key in ("3m","6m","12m","24m","36m"):
@@ -2856,6 +2864,7 @@ def merge_irp_disclosure(bank,current,disclosure_banks):
 
         if (
             bank in disclosure_primary_banks
+            or direct_fetch_failed
             or rates.get(key) is None
         ):
             if rates.get(key)!=incoming:
@@ -2884,13 +2893,19 @@ def merge_irp_disclosure(bank,current,disclosure_banks):
     if disc.get("status"):
         current["disclosure_status"]=disc.get("status")
 
-    if changed and current.get("status") in (
-        "research_pending",
-        "parser_pending",
-        "verified_source_rate_pending",
-        "rate_not_found",
-        "verified_official_partial",
+    if changed and (
+        current.get("status") in (
+            "research_pending",
+            "parser_pending",
+            "verified_source_rate_pending",
+            "rate_not_found",
+            "verified_official_partial",
+        )
+        or direct_fetch_failed
     ):
+        # 실패한 수집기의 오류 메시지는 추적용으로 남기고 상태만 공시 검증으로 올린다.
+        if current.get("error"):
+            current["last_direct_error"]=current.pop("error")
         current["status"]="verified_disclosure_merged"
 
     # 공시 파일에 월/기준일이 있으면 보존
@@ -2908,6 +2923,11 @@ def merge_irp_disclosure(bank,current,disclosure_banks):
         current["note"]=(
             clean(current.get("note"))
             + " | 최신 사업자 IRP 공시값 우선 적용"
+        ).strip(" |")
+    elif direct_fetch_failed and changed:
+        current["note"]=(
+            clean(current.get("note"))
+            + " | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용"
         ).strip(" |")
 
     return apply_irp_latest_month_metadata(current)
@@ -4049,6 +4069,45 @@ def retain_last_known_good_on_fetch_error(current,previous):
     return retained
 
 
+def disclosure_only_irp_rows(map_banks, disclosure_banks):
+    """통합연금포털 공시에만 있는 저축은행을 IRP 행으로 추가한다.
+
+    - ISA는 신탁업을 겸영하는 일부 저축은행만 취급하므로 빈 ISA 행을 만들지 않는다.
+    - 개별 홈페이지 수집 대상이 아니어도 공식 통합공시 금리는 보여준다.
+    """
+    rows=[]
+    map_banks=map_banks or {}
+
+    for bank in sorted(disclosure_banks or {}):
+        if bank in map_banks:
+            continue
+
+        disc=(disclosure_banks or {}).get(bank)
+        if not isinstance(disc,dict) or not _rates_have_value(disc):
+            continue
+
+        sources=[s for s in (disc.get("sources") or []) if isinstance(s,dict)]
+        cfg={
+            "product": clean(disc.get("product")) or "퇴직연금 정기예금",
+            "url": (sources[0].get("source_url") if sources else None),
+        }
+
+        item=blank(bank,"irp",cfg,"research_pending")
+        item=merge_irp_disclosure(bank,item,disclosure_banks)
+        item=apply_irp_latest_month_metadata(item)
+
+        item["rate_type"]="DC·IRP 약정금리"
+        item["collection_scope"]="irp_only_disclosure"
+        item["note"]=(
+            clean(item.get("note"))+
+            " | ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. "
+            "IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집."
+        ).strip(" |")
+        rows.append(item)
+
+    return rows
+
+
 def main():
     mp=load(MAP)
     a=[]
@@ -4085,13 +4144,24 @@ def main():
         elif bank in ("웰컴","웰컴저축은행"):
             x=welcome_isa(bank,"isa",cfg["isa"])
             y=welcome_irp(bank,"irp",cfg["irp"])
+            y=merge_irp_disclosure(
+                bank,
+                y,
+                disclosure_banks
+            )
 
         # OK:
         # ISA/IRP 모두 검증 완료된 공식 홈페이지 API를 사용.
         # 공식 API에서 제공하지 않는 기간을 과거 공시값으로 보충하지 않는다.
+        # 단, 공식 API 수집이 실패한 경우에는 오늘 재확인한 통합공시로 교체한다.
         elif bank=="OK":
             x=ok_isa(bank,"isa",cfg["isa"])
             y=ok_irp(bank,"irp",cfg["irp"])
+            y=merge_irp_disclosure(
+                bank,
+                y,
+                disclosure_banks
+            )
 
         # DB:
         # ISA는 검증 완료된 DB 공식 홈페이지 API 사용.
@@ -4158,6 +4228,15 @@ def main():
         )
 
     save(ISA,a)
+
+    # 통합연금포털 공시로만 확인되는 저축은행은 IRP 목록에만 추가한다.
+    extra_irp=disclosure_only_irp_rows(mp["banks"],disclosure_banks)
+    if extra_irp:
+        b.extend(extra_irp)
+        print("추가 IRP 행(통합공시 전용):",len(extra_irp),"곳")
+        for item in extra_irp:
+            print("  +",item["bank"],item["rates"],f"[{item['status']}]")
+
     save(IRP,b)
 
     print("="*72)

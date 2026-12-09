@@ -6,18 +6,45 @@
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 4.15,
+      "12m": 4.0,
       "24m": 3.6,
       "36m": 3.2
     },
     "status": "verified_disclosure_merged",
     "source_url": "https://www.woorisavingsbank.com/product/deposite/list.do",
-    "updated_at": "2026-12-09 08:49:08",
-    "rate_month": "2026-08",
+    "updated_at": "2026-12-09 09:46:52",
+    "rate_month": "2026-11",
     "rate_type": "IRP/DC·IRP",
     "effective_date": "2026-08-01",
     "note": "우리금융저축은행 퇴직연금(IRP) 2026-08 적용 DC/IRP 약정금리. 사업자 최신 월 공시가 있으면 해당 공시값을 우선 적용. | 최신 사업자 IRP 공시값 우선 적용",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)우리금융저축은행/ 정기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)우리금융저축은행/ 정기예금/2년",
+        "period": "24m",
+        "irp_rate": 3.6,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)우리금융저축은행/ 정기예금/3년",
+        "period": "36m",
+        "irp_rate": 3.2,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -41,11 +68,11 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "disclosure_date": "2026-11-01",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-08-01",
-    "collected_at": "2026-12-09 08:49:08",
+    "collected_at": "2026-12-09 09:46:52",
     "disclosure_date_source": "existing_collector",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "KB",
@@ -54,16 +81,42 @@
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 4.0,
+      "12m": 3.5,
       "24m": 2.6,
       "36m": 2.4
     },
-    "status": "fetch_or_parse_error",
+    "status": "verified_disclosure_merged",
     "source_url": "https://www.kbsavings.com/websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18",
-    "updated_at": "2026-12-09 08:49:14",
-    "note": "KB IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.kbsavings.com', port=443): Max retries exceeded with url: /websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
-    "error": "HTTPSConnectionPool(host='www.kbsavings.com', port=443): Max retries exceeded with url: /websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+    "updated_at": "2026-12-09 09:46:59",
+    "note": "KB IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.kbsavings.com', port=443): Max retries exceeded with url: /websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))) | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)KB저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 3.5,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)KB저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 2.6,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)KB저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 2.4,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -87,31 +140,76 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "last_direct_error": "HTTPSConnectionPool(host='www.kbsavings.com', port=443): Max retries exceeded with url: /websquare/websquare.jsp?w2xPath=/jsp/depositItemInfo/depositItemInfo.xml&ITEM_CODE=IB18 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-11-26",
-    "collected_at": "2026-12-09 08:49:14",
-    "disclosure_date_source": "kb_thirdparty_disclosure_page",
-    "disclosure_date_url": "https://okbfex.kbstar.com/quics?page=C110015",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:46:59",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "신한",
     "category": "IRP",
     "product": "퇴직연금 정기예금(DC/IRP)",
     "rates": {
-      "3m": null,
-      "6m": null,
-      "12m": 4.0,
-      "24m": 2.0,
-      "36m": 1.9
+      "3m": 2.0,
+      "6m": 2.5,
+      "12m": 4.08,
+      "24m": 2.9,
+      "36m": 2.4
     },
-    "status": "fetch_or_parse_error",
+    "status": "verified_disclosure_merged",
     "source_url": "https://www.shinhansavings.com/PD_0081",
-    "updated_at": "2026-12-09 08:50:05",
-    "note": "신한 IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.shinhansavings.com', port=443): Max retries exceeded with url: /PD_0081 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shinhansavings.com', port=443) at 0x7764c7ceb110>, 'Connection to www.shinhansavings.com timed out. (connect timeout=20)'))",
+    "updated_at": "2026-12-09 09:47:43",
+    "note": "신한 IRP 공식 API 수집 실패: HTTPSConnectionPool(host='www.shinhansavings.com', port=443): Max retries exceeded with url: /PD_0081 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shinhansavings.com', port=443) at 0x70c241824190>, 'Connection to www.shinhansavings.com timed out. (connect timeout=20)')) | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.08,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/2년",
+        "period": "24m",
+        "irp_rate": 2.9,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)신한저축은행/정기 예금/6개월",
+        "period": "6m",
+        "irp_rate": 2.5,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/3년",
+        "period": "36m",
+        "irp_rate": 2.4,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)신한저축은행/정기 예금/3개월",
+        "period": "3m",
+        "irp_rate": 2.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -135,14 +233,13 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-11-26",
-    "collected_at": "2026-12-09 08:50:05",
-    "disclosure_date_source": "kb_thirdparty_disclosure_page",
-    "disclosure_date_url": "https://okbfex.kbstar.com/quics?page=C110015",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:47:43",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "하나",
@@ -151,15 +248,41 @@
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 4.0,
+      "12m": 3.5,
       "24m": 3.0,
       "36m": 3.0
     },
-    "status": "fetch_or_parse_error",
+    "status": "verified_disclosure_merged",
     "source_url": "https://www.hanasavings.com/YPR/YPR0104",
-    "updated_at": "2026-12-09 08:50:48",
-    "error": "403 Client Error: Forbidden for url: https://www.hanasavings.com/YPR/YPR0104",
+    "updated_at": "2026-12-09 09:48:05",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)하나저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 3.5,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)하나저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 3.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)하나저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 3.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -183,14 +306,15 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "last_direct_error": "403 Client Error: Forbidden for url: https://www.hanasavings.com/YPR/YPR0104",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "note": "개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-11-26",
-    "collected_at": "2026-12-09 08:50:48",
-    "disclosure_date_source": "kb_thirdparty_disclosure_page",
-    "disclosure_date_url": "https://okbfex.kbstar.com/quics?page=C110015",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:48:05",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "SBI",
@@ -199,15 +323,42 @@
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 4.2,
+      "12m": 4.0,
       "24m": 4.1,
       "36m": 4.1
     },
     "status": "verified_disclosure_merged",
     "source_url": "https://www.sbisb.co.kr/gds0010100.act",
-    "updated_at": "2026-12-09 08:50:50",
+    "updated_at": "2026-12-09 09:48:06",
     "note": "공식 상품공시 화면에 퇴직연금 카테고리 존재 확인. 상세 금리 값은 현재 공개 HTML에서 확인되지 않아 None 유지. | 최신 사업자 IRP 공시값 우선 적용",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)SBI저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 4.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)SBI저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 4.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)교보SBI저축은행 /정기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -231,40 +382,48 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-11-26",
-    "collected_at": "2026-12-09 08:50:50",
-    "disclosure_date_source": "kb_thirdparty_disclosure_page",
-    "disclosure_date_url": "https://okbfex.kbstar.com/quics?page=C110015",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:48:06",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "OK",
     "category": "IRP",
-    "product": "퇴직연금정기예금",
+    "product": "정기 예금/1년",
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 4.0,
-      "24m": 3.5,
+      "12m": 4.16,
+      "24m": 3.66,
       "36m": null
     },
-    "status": "stale_retained_after_fetch_error",
-    "source_url": "https://www.oksavingsbank.com/#/gdsDepsMngmDtl?depsGdsSqno=1237&pageNo=2&menuCd=00365&mngmTr=00000&inrtTp=00000&etryMthd=00000&acmlMthd=00000&entrObjc=00000&frdmEtryMthd=00000",
-    "updated_at": "2026-10-23 04:23:07",
-    "effective_date": "2026-10-01",
-    "depsGdsSqno": "1237",
-    "note": "OK저축은행 공식 홈페이지 상품정보 API 자동수집. IRP / depsGdsSqno=1237 / 시행일=2026-10-01 | 이번 공식소스 수집 실패로 직전 정상금리 유지 | 이번 공식소스 수집 실패로 직전 정상금리 유지",
-    "disclosure_date": "2026-10-01",
-    "collected_at": "2026-10-23 04:23:07",
-    "disclosure_date_source": "existing_collector",
-    "rate_type": "IRP/DC·IRP",
-    "rate_month": "2026-10",
-    "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_checked_at": "2026-12-09 08:48:51",
+    "status": "verified_disclosure_merged",
+    "source_url": null,
+    "updated_at": "2026-12-09 09:48:10",
+    "note": "OK저축은행 공식 IRP API 수집 실패: 400 Client Error: Bad Request for url: https://www.oksavingsbank.com/serviceEndpoint/httpService/request.json | 개별 홈페이지 수집 실패로 오늘 재확인한 통합공시 금리 적용",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)OK저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.16,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)OK저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 3.66,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -281,13 +440,14 @@
       }
     ],
     "disclosure_status": "verified_disclosure_partial",
-    "stale": true,
-    "retained_last_good": true,
-    "last_fetch_status": "fetch_or_parse_error",
-    "last_attempt_at": "2026-12-09 08:50:53",
-    "last_fetch_error": "400 Client Error: Bad Request for url: https://www.oksavingsbank.com/serviceEndpoint/httpService/request.json",
-    "retry_attempt_at": "2026-12-08 16:14:34",
-    "retry_phase": "06:30_second_check"
+    "last_direct_error": "400 Client Error: Bad Request for url: https://www.oksavingsbank.com/serviceEndpoint/httpService/request.json",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "IRP/DC·IRP",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collected_at": "2026-12-09 09:48:10",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "한국투자",
@@ -302,7 +462,7 @@
     },
     "status": "verified_official",
     "source_url": "https://sb.koreainvestment.com/?PRD-PDS001-11#",
-    "updated_at": "2026-12-09 08:52:09",
+    "updated_at": "2026-12-09 09:49:46",
     "db_rates": {
       "3m": 2.0,
       "6m": 4.4,
@@ -323,12 +483,57 @@
     "browser": "Chrome",
     "selenium_attempt": 1,
     "disclosure_date": null,
-    "collected_at": "2026-12-09 08:52:09",
+    "collected_at": "2026-12-09 09:49:46",
     "disclosure_date_source": "not_collected",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_checked_at": "2026-12-09 08:48:51",
+    "disclosure_checked_at": "2026-12-09 09:46:34",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한국투자저축은행/ 정기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한국투자저축은행/ 정기예금/6개월",
+        "period": "6m",
+        "irp_rate": 2.3,
+        "member_division": "IRP",
+        "disclosure_month": "2026-10"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한국투자저축은행/ 정기예금/3개월",
+        "period": "3m",
+        "irp_rate": 2.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한국투자저축은행/ 정기예금/3년",
+        "period": "36m",
+        "irp_rate": 2.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-10"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한국투자저축은행/ 정기예금/2년",
+        "period": "24m",
+        "irp_rate": 2.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -366,17 +571,23 @@
     },
     "status": "verified_official_partial",
     "source_url": "https://www.welcomebank.co.kr/ib20/mnu/IBNFPMDSP001?ib20_wc=IBNFPMDSP001_00:IBNFPMCMN001_00&prdCd=1120255021&sysDsCd=01",
-    "updated_at": "2026-12-09 08:52:15",
-    "rate_month": "2026-12",
+    "updated_at": "2026-12-09 09:49:52",
+    "rate_month": "2026-11",
     "rate_type": "DC/IRP",
-    "disclosure_date": "2026-12-09",
+    "disclosure_date": "2026-11-01",
     "disclosure_date_source": "welcome_rate_table_reference_date",
     "disclosure_date_url": "https://www.welcomebank.co.kr/ib20/mnu/IBNFPMDSP001?ib20_wc=IBNFPMDSP001_00:IBNFPMCMN001_00&prdCd=1120255021&sysDsCd=01",
     "note": "웰컴저축은행 공식 WELCOME 퇴직연금 정기예금 상세페이지. 가장 최신 월의 12개월 DC/IRP형 약정금리만 사용. DB형 및 괄호 안 연수익률 제외.",
-    "collected_at": "2026-12-09 08:52:15",
-    "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_checked_at": "2026-12-09 08:48:51",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)웰컴저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 3.9,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -385,7 +596,10 @@
         "irp_rate": 4.25
       }
     ],
-    "disclosure_status": "verified_disclosure_partial"
+    "disclosure_status": "verified_disclosure_partial",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collected_at": "2026-12-09 09:49:52",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "애큐온",
@@ -400,9 +614,54 @@
     },
     "status": "verified_official",
     "source_url": "https://www.acuonsb.co.kr/sd_TUB_GD_INFO_T.jct",
-    "updated_at": "2026-12-09 08:52:18",
+    "updated_at": "2026-12-09 09:49:55",
     "note": "애큐온저축은행 공식 JEX 퇴직연금 상품정보 API. GD_INFO_C=1201171의 DC/IRP형 약정금리만 사용. REC_001, INT_TYPE=1, COND_TRM별 CONT_APLY_INT 기준.",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)애큐온저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.13,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)애큐온저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 3.9,
+        "member_division": "IRP",
+        "disclosure_month": "2026-10"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)애큐온저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 3.6,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)애큐온저축은행/정 기예금/6개월",
+        "period": "6m",
+        "irp_rate": 2.3,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)애큐온저축은행/정 기예금/3개월",
+        "period": "3m",
+        "irp_rate": 1.9,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -426,14 +685,13 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-12-01",
-    "collected_at": "2026-12-09 08:52:18",
-    "disclosure_date_source": "acuon_official_api:payload.CHNG_DATETIME",
-    "disclosure_date_url": "https://www.acuonsb.co.kr/sd_TUB_GD_INFO_T.jct",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:49:55",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "다올",
@@ -448,9 +706,36 @@
     },
     "status": "verified_official",
     "source_url": "https://www.daolsb.com/deposit/goods.do?gds_cd=DA106",
-    "updated_at": "2026-12-09 08:52:19",
+    "updated_at": "2026-12-09 09:49:56",
     "note": "다올저축은행 공식 퇴직연금 정기예금 DC형/IRP형 약정이율, 최종금리변경일 2026-08-01",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)다올저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)다올저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 3.4,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)다올저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 2.4,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -474,29 +759,56 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-08-01",
-    "collected_at": "2026-12-09 08:52:19",
+    "collected_at": "2026-12-09 09:49:56",
     "disclosure_date_source": "existing_collector",
-    "rate_month": "2026-08",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "DB",
     "category": "IRP",
-    "product": "정기예금",
+    "product": "정기 예금/1년",
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 4.1,
-      "24m": 4.1,
-      "36m": 4.0
+      "12m": 4.05,
+      "24m": 4.05,
+      "36m": 3.95
     },
     "status": "verified_disclosure_merged",
     "source_url": null,
-    "updated_at": "2026-12-09 08:52:22",
+    "updated_at": "2026-12-09 09:50:00",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)DB저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.05,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)DB저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 4.05,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)디비저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 3.95,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -520,31 +832,57 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "note": "최신 사업자 IRP 공시값 우선 적용",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-11-26",
-    "collected_at": "2026-12-09 08:52:22",
-    "disclosure_date_source": "kb_thirdparty_disclosure_page",
-    "disclosure_date_url": "https://okbfex.kbstar.com/quics?page=C110015",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:50:00",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "JT친애",
     "category": "IRP",
-    "product": "정기예금",
+    "product": "정기예금/1년",
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": 3.9,
-      "24m": 3.8,
-      "36m": 3.7
+      "12m": 4.08,
+      "24m": 3.98,
+      "36m": 3.88
     },
     "status": "verified_disclosure_merged",
     "source_url": null,
-    "updated_at": "2026-12-09 08:52:22",
+    "updated_at": "2026-12-09 09:50:00",
     "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)JT친애저축은행/ 정기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.08,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)JT친애저축은행/ 정기예금/2년",
+        "period": "24m",
+        "irp_rate": 3.98,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)제이티친애저축은행 /정기예금/3년",
+        "period": "36m",
+        "irp_rate": 3.88,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
       {
         "source_name": "KB퇴직연금_타사제공상품",
         "source_url": "https://okbfex.kbstar.com/quics?page=C110015",
@@ -568,15 +906,14 @@
       }
     ],
     "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
     "rate_type": "IRP/DC·IRP",
     "note": "최신 사업자 IRP 공시값 우선 적용",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": "2026-11-26",
-    "collected_at": "2026-12-09 08:52:22",
-    "disclosure_date_source": "kb_thirdparty_disclosure_page",
-    "disclosure_date_url": "https://okbfex.kbstar.com/quics?page=C110015",
-    "rate_month": "2026-12",
-    "disclosure_checked_at": "2026-12-09 08:48:51"
+    "collected_at": "2026-12-09 09:50:00",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   },
   {
     "bank": "NH",
@@ -585,18 +922,805 @@
     "rates": {
       "3m": null,
       "6m": null,
-      "12m": null,
+      "12m": 3.8,
+      "24m": 3.5,
+      "36m": null
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.nhsavingsbank.co.kr/dpisPrd/view.do?prdCode=24601",
+    "updated_at": "2026-12-09 09:50:00",
+    "note": "공식 상세페이지에서 상품 존재 확인. 금리는 월별 공지/첨부 기반이라 전용 수집기 전까지 None 유지. | 최신 사업자 IRP 공시값 우선 적용",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)NH저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 3.8,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)엔에이치저축은행/ 정기예금/2년",
+        "period": "24m",
+        "irp_rate": 3.5,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure_partial",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "IRP/DC·IRP",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collected_at": "2026-12-09 09:50:00",
+    "disclosure_date_source": "existing_collector",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "BNK",
+    "category": "IRP",
+    "product": "정 기예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.01,
+      "24m": 3.31,
+      "36m": 3.11
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)BNK저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.01,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)BNK저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 3.31,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)BNK저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 3.11,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "IBK",
+    "category": "IRP",
+    "product": "정 기예금",
+    "rates": {
+      "3m": 1.2,
+      "6m": 3.5,
+      "12m": 3.95,
+      "24m": 2.2,
+      "36m": 2.0
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)IBK저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 3.95,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)IBK저축은행/정 기예금/6개월",
+        "period": "6m",
+        "irp_rate": 3.5,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)IBK저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 2.2,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)IBK저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 2.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)IBK저축은행/정 기예금/3개월",
+        "period": "3m",
+        "irp_rate": 1.2,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "OSB",
+    "category": "IRP",
+    "product": "정 기예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 2.0,
       "24m": null,
       "36m": null
     },
-    "status": "verified_source_rate_pending",
-    "source_url": "https://www.nhsavingsbank.co.kr/dpisPrd/view.do?prdCode=24601",
-    "updated_at": "2026-12-09 08:52:22",
-    "note": "공식 상세페이지에서 상품 존재 확인. 금리는 월별 공지/첨부 기반이라 전용 수집기 전까지 None 유지.",
-    "rate_type": "IRP/DC·IRP",
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)OSB저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 2.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure_partial",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
     "rate_basis": "IRP/DC·IRP 약정금리",
-    "disclosure_date": null,
-    "collected_at": "2026-12-09 08:52:22",
-    "disclosure_date_source": "not_found"
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "고려",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.1,
+      "24m": 3.0,
+      "36m": 3.0
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)고려저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)고려저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 3.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)고려저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 3.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "대신",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.11,
+      "24m": 2.98,
+      "36m": 2.98
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)대신저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.11,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)대신저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 2.98,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)대신저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 2.98,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "더케이",
+    "category": "IRP",
+    "product": "정 기예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 3.7,
+      "24m": 2.8,
+      "36m": 2.8
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)더케이저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 3.7,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)더케이저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 2.8,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)더케이저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 2.8,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "모아",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.1,
+      "24m": 3.7,
+      "36m": 3.5
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)모아저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)모아저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 3.7,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)모아저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 3.5,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "바로",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.0,
+      "24m": 2.8,
+      "36m": 2.8
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)바로저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)바로저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 2.8,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)바로저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 2.8,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "예가람",
+    "category": "IRP",
+    "product": "정 기예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.13,
+      "24m": 3.75,
+      "36m": 3.95
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)예가람저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.13,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)예가람저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 3.95,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)예가람저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 3.75,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "유안타",
+    "category": "IRP",
+    "product": "정 기예금",
+    "rates": {
+      "3m": null,
+      "6m": null,
+      "12m": 4.06,
+      "24m": 4.06,
+      "36m": 3.86
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)유안타저축은행/정 기예금/2년",
+        "period": "24m",
+        "irp_rate": 4.06,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)유안타저축은행/정 기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.06,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)유안타저축은행/정 기예금/3년",
+        "period": "36m",
+        "irp_rate": 3.86,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "키움",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": null,
+      "6m": 4.0,
+      "12m": 4.07,
+      "24m": 4.12,
+      "36m": null
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 4.12,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.07,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움저축은행/정기 예금/6개월",
+        "period": "6m",
+        "irp_rate": 4.0,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "키움YES",
+    "category": "IRP",
+    "product": "정기예금",
+    "rates": {
+      "3m": 2.1,
+      "6m": 2.1,
+      "12m": 4.08,
+      "24m": 2.9,
+      "36m": 2.4
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/1년",
+        "period": "12m",
+        "irp_rate": 4.08,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/2년",
+        "period": "24m",
+        "irp_rate": 2.9,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/3년",
+        "period": "36m",
+        "irp_rate": 2.4,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/6개월",
+        "period": "6m",
+        "irp_rate": 2.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)키움예스저축은행/ 정기예금/3개월",
+        "period": "3m",
+        "irp_rate": 2.1,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "푸른",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": 3.4,
+      "6m": 4.2,
+      "12m": 4.2,
+      "24m": 4.2,
+      "36m": null
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)푸른저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.2,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)푸른저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 4.2,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)푸른저축은행/정기 예금/6개월",
+        "period": "6m",
+        "irp_rate": 4.2,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)푸른저축은행/정기 예금/3개월",
+        "period": "3m",
+        "irp_rate": 3.4,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
+  },
+  {
+    "bank": "한화",
+    "category": "IRP",
+    "product": "정기 예금",
+    "rates": {
+      "3m": null,
+      "6m": 3.15,
+      "12m": 4.15,
+      "24m": 3.15,
+      "36m": 2.65
+    },
+    "status": "verified_disclosure_merged",
+    "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+    "updated_at": "2026-12-09 09:50:00",
+    "disclosure_sources": [
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한화저축은행/정기 예금/1년",
+        "period": "12m",
+        "irp_rate": 4.15,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한화저축은행/정기 예금/2년",
+        "period": "24m",
+        "irp_rate": 3.15,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한화저축은행/정기 예금/6개월",
+        "period": "6m",
+        "irp_rate": 3.15,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      },
+      {
+        "source_name": "통합연금포털_원리금보장상품",
+        "source_url": "https://www.fss.or.kr/fss/lifeplan/rtrmGoods/list.do?menuNo=200970",
+        "product": "(IRP)한화저축은행/정기 예금/3년",
+        "period": "36m",
+        "irp_rate": 2.65,
+        "member_division": "IRP",
+        "disclosure_month": "2026-11"
+      }
+    ],
+    "disclosure_status": "verified_disclosure",
+    "rate_month": "2026-11",
+    "disclosure_date": "2026-11-01",
+    "rate_type": "DC·IRP 약정금리",
+    "rate_basis": "IRP/DC·IRP 약정금리",
+    "collection_scope": "irp_only_disclosure",
+    "note": "ISA는 취급하지 않는 것으로 확인되어 ISA 행을 만들지 않음. IRP/DC 금리는 금융감독원 통합연금포털 원리금보장상품 공시에서 수집.",
+    "disclosure_checked_at": "2026-12-09 09:46:34"
   }
 ]

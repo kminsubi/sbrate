@@ -68,10 +68,13 @@ def main():
     today = datetime.now(KST).date()
     generated_at = str(disclosure.get("generated_at") or "").strip()
     generated_day = parse_day(generated_at)
+    # A source can be down while another official source (통합연금포털) verified
+    # the same day. Freshness is decided by this run's verification flag, and
+    # each bank's own updated_at is checked below before its date is used.
+    # (Both sources failing keeps the previous file and exits earlier.)
     fresh_daily = (
         generated_day == today
         and disclosure.get("daily_refresh_verified") is True
-        and not disclosure.get("source_errors")
     )
 
     if not fresh_daily:
