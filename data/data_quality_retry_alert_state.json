@@ -1,9 +1,5 @@
 {
   "active": {
-    "irp:retained:ok": {
-      "first_seen": "2026-10-24",
-      "last_notified": "2026-12-04"
-    },
     "isa:retained:db": {
       "first_seen": "2026-10-23",
       "last_notified": "2026-12-03"
