@@ -1,5 +1,8 @@
 {
   "active": {
+    "irp:retained:한국투자": {
+      "first_seen": "2026-12-12"
+    },
     "isa:retained:db": {
       "first_seen": "2026-10-23",
       "last_notified": "2026-12-10"
@@ -13,11 +16,15 @@
       "last_notified": "2026-12-11"
     },
     "isa:retained:신한": {
-      "first_seen": "2026-12-06"
+      "first_seen": "2026-12-06",
+      "last_notified": "2026-12-12"
     },
     "isa:retained:하나": {
       "first_seen": "2026-11-17",
       "last_notified": "2026-12-07"
+    },
+    "isa:retained:한국투자": {
+      "first_seen": "2026-12-12"
     }
   },
   "version": 1
