@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15 21:25:34",
+  "generated_at": "2026-12-16 00:52:55",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
-  "notify": true,
+  "notify": false,
   "fingerprint": "aad3516b685ee203",
-  "previous_fingerprint": "c12464135d326ab2",
+  "previous_fingerprint": "aad3516b685ee203",
   "collector_outcomes": {
     "deposit": "success",
     "pension": "success"
@@ -22,7 +22,7 @@
       "rows": 13,
       "banks": 13,
       "valid_rate_rows": 10,
-      "verified_today": 2,
+      "verified_today": 0,
       "retained_last_good": 7,
       "unavailable_rows": 3,
       "fetch_failed_rows": 0,
@@ -32,7 +32,7 @@
       "rows": 28,
       "banks": 28,
       "valid_rate_rows": 28,
-      "verified_today": 28,
+      "verified_today": 1,
       "retained_last_good": 1,
       "unavailable_rows": 0,
       "fetch_failed_rows": 0,
@@ -98,7 +98,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 137일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 다올 265일."
     },
     {
       "level": "WARNING",
