@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:52:55",
+  "generated_at": "2026-12-16 16:44:02",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
@@ -22,7 +22,7 @@
       "rows": 13,
       "banks": 13,
       "valid_rate_rows": 10,
-      "verified_today": 0,
+      "verified_today": 2,
       "retained_last_good": 7,
       "unavailable_rows": 3,
       "fetch_failed_rows": 0,
@@ -32,7 +32,7 @@
       "rows": 28,
       "banks": 28,
       "valid_rate_rows": 28,
-      "verified_today": 1,
+      "verified_today": 28,
       "retained_last_good": 1,
       "unavailable_rows": 0,
       "fetch_failed_rows": 0,
@@ -44,7 +44,7 @@
       "level": "WARNING",
       "key": "deposit:large_rate_change",
       "section": "정기예금",
-      "message": "비정상 급변 후보: 아산 SB톡톡-정기예금 6개월 +1.60%p."
+      "message": "비정상 급변 후보: 융창 정기예금 36개월 +0.80%p."
     },
     {
       "level": "WARNING",
@@ -98,7 +98,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 다올 265일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 138일."
     },
     {
       "level": "WARNING",
