@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 10:05:57",
+  "generated_at": "2026-12-20 04:32:48",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
@@ -92,7 +92,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 141일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 142일."
     },
     {
       "level": "WARNING",
