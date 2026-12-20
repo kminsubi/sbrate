@@ -22,8 +22,8 @@
         "tel": "18997979",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.05,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -50,8 +50,8 @@
         "tel": "18997979",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.05,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -2822,8 +2822,8 @@
         "tel": "15884111",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.06,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -2850,8 +2850,8 @@
         "tel": "15884111",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.06,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -3186,8 +3186,8 @@
         "tel": "15884111",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.06,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -3915,7 +3915,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": 0.05,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -3943,7 +3943,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": 0.05,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -5846,10 +5846,10 @@
         "tel": "18997979",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
-        "change_12": -0.05,
-        "change_24": -0.05,
-        "change_36": -0.05
+        "change_6": 0.0,
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "애큐온",
@@ -6182,7 +6182,7 @@
         "tel": "18338889",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
+        "change_6": 0.0,
         "change_12": 0,
         "change_24": 0,
         "change_36": 0
@@ -6210,7 +6210,7 @@
         "tel": "15884111",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.06,
+        "change_6": 0.0,
         "change_12": 0,
         "change_24": 0,
         "change_36": 0
@@ -6238,7 +6238,7 @@
         "tel": "15884111",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.06,
+        "change_6": 0.0,
         "change_12": 0,
         "change_24": 0,
         "change_36": 0
@@ -6799,7 +6799,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0.0,
-        "change_12": -0.04,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -6967,7 +6967,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": 0.08,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -6995,7 +6995,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": 0.08,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -7023,7 +7023,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": 0.08,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7051,7 +7051,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": 0.08,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7079,7 +7079,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": 0.08,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7107,7 +7107,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": 0.08,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -7779,9 +7779,9 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
-        "change_24": -0.05,
-        "change_36": -0.05
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "OK",
@@ -7807,9 +7807,9 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
-        "change_24": -0.05,
-        "change_36": -0.05
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "대신",
@@ -7863,7 +7863,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.04,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -9067,7 +9067,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -9095,7 +9095,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -10469,7 +10469,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.07
+        "change_36": 0.0
     },
     {
         "bank": "상상인플러스",
@@ -10497,7 +10497,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.07
+        "change_36": 0.0
     },
     {
         "bank": "상상인플러스",
@@ -10525,7 +10525,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.07
+        "change_36": 0.0
     },
     {
         "bank": "상상인플러스",
@@ -10553,7 +10553,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.07
+        "change_36": 0.0
     },
     {
         "bank": "상상인플러스",
@@ -10581,7 +10581,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.07
+        "change_36": 0.0
     },
     {
         "bank": "상상인플러스",
@@ -10609,7 +10609,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.07
+        "change_36": 0.0
     },
     {
         "bank": "유니온",
@@ -10665,7 +10665,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.05
+        "change_36": 0.0
     },
     {
         "bank": "OSB",
@@ -10693,7 +10693,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.05
+        "change_36": 0.0
     },
     {
         "bank": "유니온",
