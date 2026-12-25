@@ -2,19 +2,19 @@
   "active": {
     "irp:retained:한국투자": {
       "first_seen": "2026-12-12",
-      "last_notified": "2026-12-18"
+      "last_notified": "2026-12-25"
     },
     "isa:retained:db": {
       "first_seen": "2026-10-23",
-      "last_notified": "2026-12-17"
+      "last_notified": "2026-12-25"
     },
     "isa:retained:kb": {
       "first_seen": "2026-10-08",
-      "last_notified": "2026-12-17"
+      "last_notified": "2026-12-25"
     },
     "isa:retained:ok": {
       "first_seen": "2026-10-24",
-      "last_notified": "2026-12-18"
+      "last_notified": "2026-12-25"
     },
     "isa:retained:애큐온": {
       "first_seen": "2026-12-16",
@@ -26,7 +26,7 @@
     },
     "isa:retained:한국투자": {
       "first_seen": "2026-12-12",
-      "last_notified": "2026-12-18"
+      "last_notified": "2026-12-25"
     }
   },
   "version": 1

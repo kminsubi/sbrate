@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 11:00:07",
+  "generated_at": "2026-12-25 10:54:50",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
@@ -86,7 +86,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 다올 273일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 다올 274일."
     },
     {
       "level": "WARNING",
