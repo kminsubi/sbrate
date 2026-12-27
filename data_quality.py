@@ -19,6 +19,7 @@ ISA_FILE = os.path.join(DATA_DIR, "isa_rates.json")
 IRP_FILE = os.path.join(DATA_DIR, "irp_rates.json")
 PENSION_SOURCES_FILE = os.path.join(BASE_DIR, "pension_sources.json")
 STATUS_FILE = os.path.join(DATA_DIR, "data_quality_status.json")
+UPDATE_INFO_FILE = os.path.join(DATA_DIR, "update_info.json")
 KST = timezone(timedelta(hours=9))
 DEPOSIT_PERIODS = ("1", "3", "6", "12", "24", "36")
 PENSION_PERIODS = ("3m", "6m", "12m", "24m", "36m")
@@ -76,6 +77,11 @@ def add_issue(issues, level, key, section, message):
     issues.append({"level": level, "key": key, "section": section, "message": message})
 
 
+def disclosure_basis(row):
+    """공시 기준일(월 공시면 YYYY-MM-01). 값이 바뀌면 새 공시가 반영된 것이다."""
+    return str((row or {}).get("reg_date") or "").strip()
+
+
 def is_woori(row):
     return normalize_name((row or {}).get("bank")) == "우리금융"
 
@@ -116,11 +122,23 @@ def validate_deposit(issues, collector_outcome):
     if len(banks) < 50:
         add_issue(issues, "ERROR", "deposit:bank_count_too_low", "정기예금", f"수집 은행 수가 {len(banks)}개사로 비정상적으로 적습니다.")
 
+    previous_by_key = {
+        (str(old.get("bank") or ""), str(old.get("product") or "")): old
+        for old in previous
+    }
+
     invalid_rate_count = 0
     empty_rate_rows = 0
     extreme_changes = []
     for row in latest:
         valid_rates = 0
+        key = (str(row.get("bank") or ""), str(row.get("product") or ""))
+        old = previous_by_key.get(key)
+        old_basis = disclosure_basis(old)
+        new_basis = disclosure_basis(row)
+        # 직전 값과 공시 기준일이 다르면 새 공시(예: 월 공시 갱신)로 금리가
+        # 개정된 것이다. 같은 공시월 안에서의 급변과 구분한다.
+        disclosure_refresh = bool(old) and old_basis != new_basis
         for period in DEPOSIT_PERIODS:
             rate = safe_float(row.get(f"top_{period}m"))
             if rate is None:
@@ -130,7 +148,10 @@ def validate_deposit(issues, collector_outcome):
                 invalid_rate_count += 1
             change = safe_float(row.get(f"change_{period}"))
             if change is not None and abs(change) >= 0.50:
-                extreme_changes.append((str(row.get("bank") or "-"), str(row.get("product") or "-"), period, change))
+                extreme_changes.append((
+                    key[0] or "-", key[1] or "-", period, change,
+                    disclosure_refresh, old_basis, new_basis,
+                ))
         if valid_rates == 0:
             empty_rate_rows += 1
 
@@ -141,10 +162,25 @@ def validate_deposit(issues, collector_outcome):
         add_issue(issues, "WARNING", "deposit:many_empty_rates", "정기예금", f"전체 기간 금리가 비어 있는 상품이 {empty_rate_rows}건입니다.")
 
     if extreme_changes:
-        max_change = max(extreme_changes, key=lambda x: abs(x[3]))
-        level = "ERROR" if abs(max_change[3]) >= 2.0 else "WARNING"
-        bank, product, period, change = max_change
-        add_issue(issues, level, "deposit:large_rate_change", "정기예금", f"비정상 급변 후보: {bank} {product} {period}개월 {change:+.2f}%p.")
+        # 공시 기준일이 바뀐 행(월 공시 갱신 등 공식 개정)의 ±2.00%p 이상 변동은
+        # 수집·파싱 오류가 아니라 공시된 금리 변경이다. 경고로만 남기고 발행을
+        # 막지 않는다. 같은 공시 기준일에서의 ±2.00%p 이상 급변은 기존대로 차단한다.
+        blocking = [x for x in extreme_changes if abs(x[3]) >= 2.0 and not x[4]]
+        if blocking:
+            bank, product, period, change = max(blocking, key=lambda x: abs(x[3]))[:4]
+            add_issue(issues, "ERROR", "deposit:large_rate_change", "정기예금", f"비정상 급변 후보: {bank} {product} {period}개월 {change:+.2f}%p.")
+        else:
+            bank, product, period, change, refresh, old_basis, new_basis = max(extreme_changes, key=lambda x: abs(x[3]))
+            if abs(change) >= 2.0 and refresh:
+                add_issue(
+                    issues,
+                    "WARNING",
+                    "deposit:large_rate_change_disclosure_refresh",
+                    "정기예금",
+                    f"공시 기준일 변경({old_basis[:10] or '-'} → {new_basis[:10] or '-'})에 따른 급변: {bank} {product} {period}개월 {change:+.2f}%p. 공시 갱신으로 보여 차단하지 않습니다.",
+                )
+            else:
+                add_issue(issues, "WARNING", "deposit:large_rate_change", "정기예금", f"비정상 급변 후보: {bank} {product} {period}개월 {change:+.2f}%p.")
 
     woori_rows = [row for row in latest if is_woori(row)]
     woori_rep = [row for row in woori_rows if "회전정기예금" in str(row.get("product") or "").replace(" ", "")]
@@ -159,6 +195,21 @@ def validate_deposit(issues, collector_outcome):
         woori_rate = max((safe_float(row.get("top_12m")) for row in woori_rep if safe_float(row.get("top_12m")) is not None), default=None)
         if woori_rate is None:
             add_issue(issues, "ERROR", "deposit:woori_rep_rate_missing", "정기예금", "우리금융 회전정기예금 12개월 금리가 비어 있습니다.")
+
+    # 06:30 재시도 잡은 정기예금을 다시 수집하지 않는다. 그 잡에서는 방금 수집한
+    # 값이 아니라 저장소에 커밋된 이전 데이터를 검사하므로, 정기예금이 오늘 차단으로
+    # 발행되지 않았는데도 통과할 수 있다. 마지막 발행일을 함께 확인해 드러낸다.
+    update_info = load_json(UPDATE_INFO_FILE, {})
+    last_update_raw = update_info.get("last_update") if isinstance(update_info, dict) else None
+    last_update = parse_date(last_update_raw)
+    if last_update != now_kst().date():
+        add_issue(
+            issues,
+            "WARNING",
+            "deposit:not_published_today",
+            "정기예금",
+            f"정기예금 데이터가 오늘 반영되지 않았습니다(마지막 반영 {last_update_raw or '-'}).",
+        )
 
     return {"items": current_count, "banks": len(banks), "previous_items": previous_count, "previous_banks": len(previous_banks), "woori_rate_12m": woori_rate}
 
