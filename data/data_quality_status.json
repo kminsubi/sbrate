@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27 17:26:59",
+  "generated_at": "2026-12-28 05:13:59",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
   "notify": true,
-  "fingerprint": "c96fbf72dcec499c",
-  "previous_fingerprint": "f1b20a16a2627174",
+  "fingerprint": "8850524fbf093e12",
+  "previous_fingerprint": "c96fbf72dcec499c",
   "collector_outcomes": {
     "deposit": "success",
     "pension": "success"
@@ -40,12 +40,6 @@
     }
   },
   "issues": [
-    {
-      "level": "WARNING",
-      "key": "deposit:large_rate_change_disclosure_refresh",
-      "section": "정기예금",
-      "message": "공시 기준일 변경(2026-11-01 → 2026-12-01)에 따른 급변: 진주 안심정기예금(부산,창원,울산) (창구전용) 1개월 +2.00%p. 공시 갱신으로 보여 차단하지 않습니다."
-    },
     {
       "level": "WARNING",
       "key": "isa:retained:kb",
@@ -98,7 +92,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 149일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 150일."
     },
     {
       "level": "WARNING",
