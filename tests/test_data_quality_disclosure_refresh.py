@@ -163,3 +163,96 @@ def test_published_today_has_no_freshness_warning(tmp_path, monkeypatch):
     guard.validate_deposit(issues, "success")
 
     assert not _issues(issues, "deposit:not_published_today")
+
+
+# --- 공시 기준일(reg_date) 유효성 보강: 누락·이상값은 공시 갱신으로 인정하지 않는다 ---
+
+
+def test_valid_disclosure_basis_requires_first_of_month_date():
+    assert guard.valid_disclosure_basis("2026-12-01 00:00:00.0").isoformat() == "2026-12-01"
+    assert guard.valid_disclosure_basis("2026-12-01").isoformat() == "2026-12-01"
+    assert guard.valid_disclosure_basis(None) is None
+    assert guard.valid_disclosure_basis("") is None
+    assert guard.valid_disclosure_basis("not-a-date") is None
+    assert guard.valid_disclosure_basis("2026-13-01") is None
+    assert guard.valid_disclosure_basis("2026-12-02 00:00:00.0") is None
+
+
+def test_missing_old_reg_date_is_not_a_disclosure_refresh(tmp_path, monkeypatch):
+    """직전 행 reg_date가 None이어도 급변이 공시 갱신 WARNING으로 통과되면 안 된다."""
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(NOV, base) + [_jinju(None, "1", {})]
+    latest = _base_rows(DEC, base) + [_jinju(DEC, "3", {"1": 2.0})]
+    _write(tmp_path, monkeypatch, latest, previous)
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    blocking = _issues(issues, "deposit:large_rate_change", "ERROR")
+    assert len(blocking) == 1
+    assert "진주" in blocking[0]["message"]
+    assert not _issues(issues, "deposit:large_rate_change_disclosure_refresh")
+
+
+def test_missing_new_reg_date_is_not_a_disclosure_refresh(tmp_path, monkeypatch):
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(NOV, base) + [_jinju(NOV, "1", {})]
+    latest = _base_rows(DEC, base) + [_jinju(None, "3", {"1": 2.0})]
+    _write(tmp_path, monkeypatch, latest, previous)
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    blocking = _issues(issues, "deposit:large_rate_change", "ERROR")
+    assert len(blocking) == 1
+    assert "진주" in blocking[0]["message"]
+    assert not _issues(issues, "deposit:large_rate_change_disclosure_refresh")
+
+
+def test_invalid_new_reg_date_is_not_a_disclosure_refresh(tmp_path, monkeypatch):
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(NOV, base) + [_jinju(NOV, "1", {})]
+    latest = _base_rows(DEC, base) + [
+        _jinju("2026-12-02 00:00:00.0", "3", {"1": 2.0}),
+    ]
+    _write(tmp_path, monkeypatch, latest, previous)
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    blocking = _issues(issues, "deposit:large_rate_change", "ERROR")
+    assert len(blocking) == 1
+    assert "진주" in blocking[0]["message"]
+    assert not _issues(issues, "deposit:large_rate_change_disclosure_refresh")
+
+
+def test_same_disclosure_date_different_string_is_not_a_refresh(tmp_path, monkeypatch):
+    """같은 공시 기준일이면 문자열 표기만 달라도 공시 갱신이 아니다."""
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(DEC, base) + [_jinju("2026-12-01 00:00:00.0", "1", {})]
+    latest = _base_rows(DEC, base) + [_jinju("2026-12-01", "3", {"1": 2.0})]
+    _write(tmp_path, monkeypatch, latest, previous)
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    blocking = _issues(issues, "deposit:large_rate_change", "ERROR")
+    assert len(blocking) == 1
+    assert "진주" in blocking[0]["message"]
+    assert not _issues(issues, "deposit:large_rate_change_disclosure_refresh")
+
+
+def test_month_disclosure_dates_refresh_across_string_formats(tmp_path, monkeypatch):
+    """양쪽 모두 유효한 YYYY-MM-01이고 월이 다르면 표기가 달라도 공시 갱신이다."""
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(NOV, base) + [_jinju("2026-11-01", "1", {})]
+    latest = _base_rows(DEC, base) + [_jinju("2026-12-01 00:00:00.0", "3", {"1": 2.0})]
+    _write(tmp_path, monkeypatch, latest, previous)
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    assert not _issues(issues, "deposit:large_rate_change", "ERROR")
+    refresh = _issues(issues, "deposit:large_rate_change_disclosure_refresh", "WARNING")
+    assert len(refresh) == 1
+    assert "2026-11-01" in refresh[0]["message"] and "2026-12-01" in refresh[0]["message"]
