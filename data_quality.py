@@ -82,6 +82,18 @@ def disclosure_basis(row):
     return str((row or {}).get("reg_date") or "").strip()
 
 
+def valid_disclosure_basis(value):
+    """유효한 월 공시 기준일(YYYY-MM-01)이면 date, 아니면 None.
+
+    reg_date가 비어 있거나(None) 날짜로 해석할 수 없거나 매월 1일이 아니면
+    공시 기준일로 인정하지 않는다.
+    """
+    parsed = parse_date(value)
+    if parsed is None or parsed.day != 1:
+        return None
+    return parsed
+
+
 def is_woori(row):
     return normalize_name((row or {}).get("bank")) == "우리금융"
 
@@ -136,9 +148,19 @@ def validate_deposit(issues, collector_outcome):
         old = previous_by_key.get(key)
         old_basis = disclosure_basis(old)
         new_basis = disclosure_basis(row)
+        old_basis_date = valid_disclosure_basis(old_basis)
+        new_basis_date = valid_disclosure_basis(new_basis)
         # 직전 값과 공시 기준일이 다르면 새 공시(예: 월 공시 갱신)로 금리가
         # 개정된 것이다. 같은 공시월 안에서의 급변과 구분한다.
-        disclosure_refresh = bool(old) and old_basis != new_basis
+        # 어느 한쪽이라도 reg_date가 없거나 유효한 월 공시일(YYYY-MM-01)이
+        # 아니면 공시 갱신으로 인정하지 않는다(누락·이상값으로 급변이 통과되지 않게).
+        # 비교는 원문 문자열이 아니라 공시 기준일(date)로 한다.
+        disclosure_refresh = (
+            bool(old)
+            and old_basis_date is not None
+            and new_basis_date is not None
+            and old_basis_date != new_basis_date
+        )
         for period in DEPOSIT_PERIODS:
             rate = safe_float(row.get(f"top_{period}m"))
             if rate is None:
