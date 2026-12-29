@@ -256,3 +256,83 @@ def test_month_disclosure_dates_refresh_across_string_formats(tmp_path, monkeypa
     refresh = _issues(issues, "deposit:large_rate_change_disclosure_refresh", "WARNING")
     assert len(refresh) == 1
     assert "2026-11-01" in refresh[0]["message"] and "2026-12-01" in refresh[0]["message"]
+
+
+# --- 2027 연도 경계 · 기준일 진행 방향 가드 ---
+
+JAN = "2027-01-01 00:00:00.0"
+
+
+def _fixed_now(monkeypatch, year, month, day, hour=0, minute=30):
+    from datetime import datetime
+    fixed = datetime(year, month, day, hour, minute, tzinfo=guard.KST)
+    monkeypatch.setattr(guard, "now_kst", lambda: fixed)
+
+
+def test_valid_disclosure_basis_accepts_2027_january_first():
+    assert guard.valid_disclosure_basis(JAN).isoformat() == "2027-01-01"
+    assert guard.valid_disclosure_basis("2027-01-01").isoformat() == "2027-01-01"
+
+
+def test_is_forward_disclosure_refresh_only_when_basis_moves_forward():
+    from datetime import date
+    assert guard.is_forward_disclosure_refresh(date(2026, 12, 1), date(2027, 1, 1)) is True
+    assert guard.is_forward_disclosure_refresh(date(2026, 11, 1), date(2026, 12, 1)) is True
+    assert guard.is_forward_disclosure_refresh(date(2027, 1, 1), date(2026, 12, 1)) is False
+    assert guard.is_forward_disclosure_refresh(date(2026, 12, 1), date(2026, 12, 1)) is False
+    assert guard.is_forward_disclosure_refresh(None, date(2027, 1, 1)) is False
+    assert guard.is_forward_disclosure_refresh(date(2026, 12, 1), None) is False
+
+
+def test_year_rollover_dec_2026_to_jan_2027_is_a_disclosure_refresh(tmp_path, monkeypatch):
+    """2027-01-01 연도 경계: 2026-12-01 → 2027-01-01 공시 갱신 급변은 WARNING으로 통과한다."""
+    _fixed_now(monkeypatch, 2027, 1, 1)
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(DEC, base) + [_jinju(DEC, "1", {})]
+    latest = _base_rows(JAN, base) + [_jinju(JAN, "3", {"1": 2.0})]
+    _write(tmp_path, monkeypatch, latest, previous, last_update="2027-01-01 00:30:00")
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    assert not _issues(issues, "deposit:large_rate_change", "ERROR")
+    refresh = _issues(issues, "deposit:large_rate_change_disclosure_refresh", "WARNING")
+    assert len(refresh) == 1
+    assert "2026-12-01" in refresh[0]["message"] and "2027-01-01" in refresh[0]["message"]
+    assert not _issues(issues, "deposit:not_published_today")
+
+
+def test_backward_disclosure_basis_is_not_a_refresh_and_blocks(tmp_path, monkeypatch):
+    """2027-01-01 → 2026-12-01 처럼 기준일이 되돌아간 급변은 공시 갱신이 아니라 차단한다."""
+    _fixed_now(monkeypatch, 2027, 1, 1)
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    previous = _base_rows(JAN, base) + [_jinju(JAN, "1", {})]
+    latest = _base_rows(DEC, base) + [_jinju(DEC, "3", {"1": 2.0})]
+    _write(tmp_path, monkeypatch, latest, previous, last_update="2027-01-01 00:30:00")
+
+    issues = []
+    guard.validate_deposit(issues, "success")
+
+    blocking = _issues(issues, "deposit:large_rate_change", "ERROR")
+    assert len(blocking) == 1
+    assert "진주" in blocking[0]["message"]
+    assert not _issues(issues, "deposit:large_rate_change_disclosure_refresh")
+
+
+def test_new_year_kst_freshness_compares_kst_date(tmp_path, monkeypatch):
+    """2027-01-01 00:30 KST 기준: 전날 23:59:59 반영분은 미발행 경고, 당일 00:30 반영분은 경고 없음."""
+    _fixed_now(monkeypatch, 2027, 1, 1)
+    base = {"1": "3.5", "3": "3.5", "6": "3.5", "12": "3.5"}
+    rows = _base_rows(JAN, base) + [_jinju(JAN, "3", {})]
+
+    _write(tmp_path, monkeypatch, rows, rows, last_update="2026-12-31 23:59:59")
+    issues = []
+    guard.validate_deposit(issues, "success")
+    stale = _issues(issues, "deposit:not_published_today", "WARNING")
+    assert len(stale) == 1
+    assert "2026-12-31 23:59:59" in stale[0]["message"]
+
+    _write(tmp_path, monkeypatch, rows, rows, last_update="2027-01-01 00:30:00")
+    issues = []
+    guard.validate_deposit(issues, "success")
+    assert not _issues(issues, "deposit:not_published_today")
