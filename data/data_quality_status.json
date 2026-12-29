@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29 13:12:09",
+  "generated_at": "2026-12-30 07:10:48",
   "timezone": "Asia/Seoul",
   "status": "WARNING",
   "block": false,
-  "notify": false,
-  "fingerprint": "aad3516b685ee203",
+  "notify": true,
+  "fingerprint": "8850524fbf093e12",
   "previous_fingerprint": "aad3516b685ee203",
   "collector_outcomes": {
     "deposit": "success",
@@ -40,12 +40,6 @@
     }
   },
   "issues": [
-    {
-      "level": "WARNING",
-      "key": "deposit:large_rate_change",
-      "section": "정기예금",
-      "message": "비정상 급변 후보: 한화 한화가족사랑정기예금 1개월 +1.70%p."
-    },
     {
       "level": "WARNING",
       "key": "isa:retained:kb",
@@ -98,7 +92,7 @@
       "level": "WARNING",
       "key": "isa:old_unverified_disclosure",
       "section": "ISA",
-      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 151일."
+      "message": "오늘 공식확인이 되지 않은 데이터 중 기준일 장기 미갱신 후보가 있습니다: 우리금융 152일."
     },
     {
       "level": "WARNING",
