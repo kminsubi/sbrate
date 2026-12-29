@@ -94,6 +94,19 @@ def valid_disclosure_basis(value):
     return parsed
 
 
+def is_forward_disclosure_refresh(old_basis_date, new_basis_date):
+    """월 공시 기준일이 이전 달에서 다음 달(또는 그 이후)로 **나아갔을 때만** 갱신으로 본다.
+
+    양쪽이 유효한 YYYY-MM-01 이고 새 기준일이 이전보다 뒤여야 한다.
+    연도 경계(2026-12-01 → 2027-01-01)는 정상 갱신으로 인정한다.
+    같은 날짜이거나 이전으로 되돌아간 기준일(예: 오래된 공시를 돌려주는 소스,
+    2027-01-01 → 2026-12-01)은 공시 갱신이 아니라 데이터 이상으로 본다.
+    """
+    if old_basis_date is None or new_basis_date is None:
+        return False
+    return new_basis_date > old_basis_date
+
+
 def is_woori(row):
     return normalize_name((row or {}).get("bank")) == "우리금융"
 
@@ -154,12 +167,11 @@ def validate_deposit(issues, collector_outcome):
         # 개정된 것이다. 같은 공시월 안에서의 급변과 구분한다.
         # 어느 한쪽이라도 reg_date가 없거나 유효한 월 공시일(YYYY-MM-01)이
         # 아니면 공시 갱신으로 인정하지 않는다(누락·이상값으로 급변이 통과되지 않게).
-        # 비교는 원문 문자열이 아니라 공시 기준일(date)로 한다.
-        disclosure_refresh = (
-            bool(old)
-            and old_basis_date is not None
-            and new_basis_date is not None
-            and old_basis_date != new_basis_date
+        # 비교는 원문 문자열이 아니라 공시 기준일(date)로 하고, 기준일이
+        # 이전 달에서 다음 달로 나아간 경우에만 갱신으로 본다(같은 날짜·되돌아간
+        # 날짜는 갱신이 아니다 — 2026-12-01 → 2027-01-01 연도 경계는 정상 갱신).
+        disclosure_refresh = bool(old) and is_forward_disclosure_refresh(
+            old_basis_date, new_basis_date
         )
         for period in DEPOSIT_PERIODS:
             rate = safe_float(row.get(f"top_{period}m"))

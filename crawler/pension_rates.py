@@ -2710,6 +2710,9 @@ def _next_month(month_value):
     year=int(m.group(1))
     month=int(m.group(2))
 
+    if not 1 <= month <= 12:
+        return None
+
     month+=1
     if month>12:
         year+=1
