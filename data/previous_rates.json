@@ -22,8 +22,8 @@
         "tel": "18997979",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.05,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -50,8 +50,8 @@
         "tel": "18997979",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.05,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -104,9 +104,9 @@
         "url": "http://www.hanwhasbank.com",
         "homepage": "http://www.hanwhasbank.com",
         "tel": "0326575000",
-        "change_1": 1.7,
-        "change_3": 1.5,
-        "change_6": 1.2,
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
         "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
@@ -132,9 +132,9 @@
         "url": "http://www.hanwhasbank.com",
         "homepage": "http://www.hanwhasbank.com",
         "tel": "0326575000",
-        "change_1": 1.7,
-        "change_3": 1.5,
-        "change_6": 1.2,
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
         "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
@@ -160,9 +160,9 @@
         "url": "http://www.hanwhasbank.com",
         "homepage": "http://www.hanwhasbank.com",
         "tel": "0326575000",
-        "change_1": 1.7,
-        "change_3": 1.5,
-        "change_6": 1.2,
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
         "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
@@ -188,9 +188,9 @@
         "url": "http://www.hanwhasbank.com",
         "homepage": "http://www.hanwhasbank.com",
         "tel": "0326575000",
-        "change_1": 1.7,
-        "change_3": 1.5,
-        "change_6": 1.2,
+        "change_1": 0.0,
+        "change_3": 0.0,
+        "change_6": 0.0,
         "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
@@ -1142,8 +1142,8 @@
         "tel": "0314433800",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.15,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -1170,8 +1170,8 @@
         "tel": "0314433800",
         "change_1": 0.0,
         "change_3": 0.0,
-        "change_6": -0.15,
-        "change_12": -0.15,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -1283,7 +1283,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -1367,7 +1367,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.1,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -1395,7 +1395,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.1,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -1423,7 +1423,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.1,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -3159,7 +3159,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.1,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -3187,7 +3187,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.1,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -3215,7 +3215,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.2,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -4251,7 +4251,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.09,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -4279,7 +4279,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.2,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -4391,7 +4391,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -4419,7 +4419,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.02,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -4447,7 +4447,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -4587,7 +4587,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.03,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -4643,7 +4643,7 @@
         "change_1": 0.0,
         "change_3": 0.0,
         "change_6": 0.0,
-        "change_12": -0.03,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -5846,8 +5846,8 @@
         "tel": "0542754060",
         "change_1": 0,
         "change_3": 0,
-        "change_6": 0.2,
-        "change_12": 0.2,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -5874,8 +5874,8 @@
         "tel": "0542754060",
         "change_1": 0,
         "change_3": 0,
-        "change_6": 0.2,
-        "change_12": 0.2,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -5902,10 +5902,10 @@
         "tel": "18997979",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
-        "change_12": -0.05,
-        "change_24": -0.05,
-        "change_36": -0.05
+        "change_6": 0.0,
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "다올",
@@ -6154,7 +6154,7 @@
         "tel": "18338889",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.1,
+        "change_6": 0.0,
         "change_12": 0,
         "change_24": 0,
         "change_36": 0
@@ -6322,7 +6322,7 @@
         "tel": "18338889",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
+        "change_6": 0.0,
         "change_12": 0,
         "change_24": 0,
         "change_36": 0
@@ -6350,7 +6350,7 @@
         "tel": "18338889",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
+        "change_6": 0.0,
         "change_12": 0,
         "change_24": 0,
         "change_36": 0
@@ -6462,8 +6462,8 @@
         "tel": "18338889",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -6490,8 +6490,8 @@
         "tel": "18338889",
         "change_1": 0,
         "change_3": 0,
-        "change_6": -0.05,
-        "change_12": -0.05,
+        "change_6": 0.0,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -6631,7 +6631,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0.0,
-        "change_12": -0.1,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -6799,7 +6799,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0.0,
-        "change_12": -0.03,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0.0
     },
@@ -7051,7 +7051,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.03,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7079,7 +7079,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.03,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7639,7 +7639,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.03,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7695,9 +7695,9 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
-        "change_24": -0.05,
-        "change_36": -0.05
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "OK",
@@ -7723,9 +7723,9 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
-        "change_24": -0.05,
-        "change_36": -0.05
+        "change_12": 0.0,
+        "change_24": 0.0,
+        "change_36": 0.0
     },
     {
         "bank": "상상인",
@@ -7863,7 +7863,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -7891,7 +7891,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.05,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -8031,7 +8031,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.11,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -8059,7 +8059,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.11,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -8087,7 +8087,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.11,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -8115,7 +8115,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.11,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -8143,7 +8143,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.11,
+        "change_12": 0.0,
         "change_24": 0,
         "change_36": 0
     },
@@ -8171,7 +8171,7 @@
         "change_1": 0,
         "change_3": 0,
         "change_6": 0,
-        "change_12": -0.11,
+        "change_12": 0.0,
         "change_24": 0.0,
         "change_36": 0
     },
@@ -10469,7 +10469,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.2
+        "change_36": 0.0
     },
     {
         "bank": "머스트삼일",
@@ -10497,7 +10497,7 @@
         "change_6": 0,
         "change_12": 0,
         "change_24": 0,
-        "change_36": 0.2
+        "change_36": 0.0
     },
     {
         "bank": "유니온",
